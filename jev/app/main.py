@@ -14,6 +14,7 @@ from rich.markdown import Markdown
 
 from app.orchestrator import MultiAgentOrchestrator
 from app.jev_client import RouteAction
+from app.config import settings
 
 
 console = Console()
@@ -23,7 +24,7 @@ def display_banner():
     banner_text = (
         "[bold cyan]TypeSafe Jev + Gemini 3.7 Flash Multi-Agent Framework[/bold cyan]\n"
         "[dim]System One Calibrated Decision Routing + System Two Frontier Specialist Execution[/dim]\n"
-        "[yellow]Powered by OmniRouter: http://localhost:20128/v1[/yellow]"
+        f"[yellow]Gateway: {settings.base_url}[/yellow]"
     )
     console.print(Panel(banner_text, border_style="cyan"))
 

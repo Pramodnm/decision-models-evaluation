@@ -24,12 +24,12 @@ class Settings(BaseModel):
         default_factory=lambda: os.getenv("JEV_MODEL", "openrouter/typesafe/jev-router")
     )
     jev_native_model: str = Field(
-        default_factory=lambda: os.getenv("JEV_NATIVE_MODEL", "KloudeKode/typesafe/jev-1.13.0")
+        default_factory=lambda: os.getenv("JEV_NATIVE_MODEL", "typesafe/jev-1.13.0")
     )
     
     # Gemini Specialist Execution Model
     specialist_model: str = Field(
-        default_factory=lambda: os.getenv("SPECIALIST_MODEL", "l-s-Poc/gemini-3.7-flash")
+        default_factory=lambda: os.getenv("SPECIALIST_MODEL", "gemini-3.7-flash")
     )
     
     # Routing Policy Thresholds

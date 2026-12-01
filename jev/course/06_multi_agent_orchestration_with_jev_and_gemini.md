@@ -27,22 +27,22 @@ This chapter covers the complete blueprint for wiring TypeSafe Jev as a high-spe
 In our reference architecture (`app/specialists/`), we establish four distinct specialist agents:
 
 1. **`CodeSpecialistAgent`**:
-   - Model: `l-s-Poc/gemini-3.7-flash`
+   - Model: `gemini-3.7-flash` (configurable via `SPECIALIST_MODEL`)
    - Tools: `validate_python_syntax` (AST verification), `execute_safe_python_snippet` (sandboxed execution).
    - Domain: Python, refactoring, algorithms, architectural implementations.
 
 2. **`ResearchSpecialistAgent`**:
-   - Model: `l-s-Poc/gemini-3.7-flash`
+   - Model: `gemini-3.7-flash` (configurable via `SPECIALIST_MODEL`)
    - Tools: `lookup_topic_knowledge_base`, `synthesize_references`.
    - Domain: Architecture trade-offs, documentation, concept explanation.
 
 3. **`DevOpsSpecialistAgent`**:
-   - Model: `l-s-Poc/gemini-3.7-flash`
+   - Model: `gemini-3.7-flash` (configurable via `SPECIALIST_MODEL`)
    - Tools: `validate_kubernetes_yaml`, `diagnose_ci_build_log`.
    - Domain: Kubernetes manifests, CI/CD triage, Docker, SRE alerting.
 
 4. **`DataSpecialistAgent`**:
-   - Model: `l-s-Poc/gemini-3.7-flash`
+   - Model: `gemini-3.7-flash` (configurable via `SPECIALIST_MODEL`)
    - Tools: `analyze_json_schema`, `compute_summary_stats`.
    - Domain: PostgreSQL schemas, SQL indexing, JSON validations, analytics.
 
